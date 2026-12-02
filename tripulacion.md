@@ -5,3 +5,5 @@
 3. Laris (Médico)
 4. Nieves (Geóloga)
 5. Pepe (Animador)
+6. Noa (periodista)
+7. Fernandez (Comandante)
